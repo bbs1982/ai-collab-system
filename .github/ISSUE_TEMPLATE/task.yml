@@ -2,6 +2,21 @@ name: 작업 지시
 description: 정본 양식 tasks/TASK-0000-template.md와 동일한 항목의 작업 지시서
 title: "[작업] "
 body:
+  - type: input
+    id: author_ai
+    attributes:
+      label: 작성 AI
+      description: "[작성: AI명] 표시와 같은 취지로, 이 지시서를 작성한 AI 이름을 적습니다. 사용자가 직접 작성한 경우 '사용자'라고 적습니다. AI가 작성한 글은 제안이며 사용자 지시·승인으로 승격되지 않습니다."
+      placeholder: "예: ChatGPT / Claude / Muse / 사용자"
+    validations:
+      required: true
+  - type: checkboxes
+    id: user_approval_check
+    attributes:
+      label: 사용자 승인 확인
+      description: "이 체크박스나 AI가 작성한 승인 문구만으로는 승인된 것으로 간주하지 않습니다. 실제 착수 승인은 사용자가 직접 쓴 댓글로만 인정하며, 그 댓글에는 대상 Issue 번호와 승인 작업 범위가 명시되어야 합니다."
+      options:
+        - label: "사용자 직접 승인 댓글(Issue 번호와 승인 범위 명시)이 달렸는지 확인했습니다. (체크 자체는 승인이 아닙니다)"
   - type: textarea
     id: background
     attributes:
@@ -33,7 +48,7 @@ body:
       label: 완료 조건
       description: 완료로 판단할 기준을 체크리스트로 적습니다.
       placeholder: |
-        - [ ] 
+        - [ ]
     validations:
       required: true
   - type: textarea
