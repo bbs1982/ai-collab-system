@@ -1,11 +1,67 @@
 name: 작업 지시
-description: 작업 지시서
+description: 정본 양식 tasks/TASK-0000-template.md와 동일한 항목의 작업 지시서
+title: "[작업] "
 body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 배경 / 목적
+      description: 왜 이 작업이 필요한지 적습니다.
+    validations:
+      required: true
   - type: textarea
     id: requirements
     attributes:
       label: 요구 사항
+      description: 구체적으로, 확인 가능한 형태로 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      description: "수정 범위 파일, 포함, 제외를 적습니다."
+      placeholder: |
+        - 수정 범위 파일:
+        - 포함:
+        - 제외:
+    validations:
+      required: true
   - type: textarea
     id: done
     attributes:
       label: 완료 조건
+      description: 완료로 판단할 기준을 체크리스트로 적습니다.
+      placeholder: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: 제약 사항
+      placeholder: |
+        - 기존 데이터·기능 보존 여부:
+        - 비용: 추가 비용 없음 / 승인 필요
+        - 배포: 사용자 승인 후에만
+  - type: input
+    id: assignee
+    attributes:
+      label: 담당
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 우선순위
+      options:
+        - 높음
+        - 보통
+        - 낮음
+  - type: input
+    id: due
+    attributes:
+      label: 기한
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료
+      description: 관련 Issue, PR, 문서 링크를 적습니다.
