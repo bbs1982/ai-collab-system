@@ -40,5 +40,5 @@
 - 이 문서가 절차의 정본입니다. WORKFLOW.md는 요약입니다.
 - 수정 왕복은 최대 2회, 초과 시 사용자가 결정합니다.
 - 병합은 사용자 승인 후 **사용자만** 수행합니다.
-- 진행 상태 정본은 Issue 라벨·PR 상태입니다: `ready-for-muse`, `in-review`, `needs-approval`. STATE.md는 요약입니다.
+- 진행 상태 정본은 Issue 라벨·PR 상태입니다: `ready-for-chatgpt`, `ready-for-muse`, `ready-for-claude`, `needs-approval`, `blocked`. STATE.md는 요약입니다.
 - Claude는 현재 GitHub 쓰기 권한이 없어 검토 의견을 직접 등록할 수 없습니다. 사용자가 PR 댓글에 붙여넣습니다.
