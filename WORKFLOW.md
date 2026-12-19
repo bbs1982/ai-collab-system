@@ -10,6 +10,7 @@
 
 ## 양식
 
+- [tasks/TASK-0000-template.md](tasks/TASK-0000-template.md) — 작업 지시서 정본 양식
 - [templates/task.md](templates/task.md) — 작업 지시서 양식 안내
 - [templates/report.md](templates/report.md) — 작업 완료 보고 양식
 - [templates/review.md](templates/review.md) — 검수 보고서 양식
@@ -17,5 +18,5 @@
 ## SHA 승인 기록 (N4)
 
 - 사용자는 PR 댓글에 승인 대상 커밋 SHA를 명시합니다.
-- 병합 직전 PR의 최신 head SHA와 승인 SHA가 일치하는지 확인합니다.
+- 병합 직전 병합자(사용자)가 PR의 최신 head SHA와 승인 SHA가 일치하는지 확인합니다.
 - SHA가 다르면 병합하지 않고 재검토와 재승인을 받습니다.
