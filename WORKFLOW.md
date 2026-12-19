@@ -15,7 +15,7 @@
 - [templates/report.md](templates/report.md) — 작업 완료 보고 양식
 - [templates/review.md](templates/review.md) — 검수 보고서 양식
 
-## SHA 승인 기록 (N4)
+## SHA 승인 기록
 
 - 사용자는 PR 댓글에 승인 대상 커밋 SHA를 명시합니다.
 - 병합 직전 병합자(사용자)가 PR의 최신 head SHA와 승인 SHA가 일치하는지 확인합니다.
