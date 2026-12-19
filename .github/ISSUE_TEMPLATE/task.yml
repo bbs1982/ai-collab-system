@@ -1,0 +1,11 @@
+name: 작업 지시
+description: 작업 지시서
+body:
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 요구 사항
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
