@@ -2,7 +2,8 @@
 
 > 정본은 Issue 라벨·PR 상태, 이 문서는 요약입니다.
 
-- 단계: PR #2·PR #3·PR #4 병합 완료, Issue #5 수정 왕복 3회 규칙 PR #6 검수 대기 (2026-12-20)
+- 단계: PR #2·PR #3·PR #4·PR #6 병합 완료, Issue #5 작업 완료 (2026-12-20)
+- PR #6 병합 커밋 SHA: a00fd8fec38900cec0a5e3ffba5775389662d513
 - PR #4 병합 커밋 SHA(PR #6 병합 전 main): 6de61aa7fd45387f39c4f980679892c83017b663
 - PR #3 병합 커밋 SHA: eb57a66e9a31f2b099cf8146ba20b7a3d3310708
 - 규칙 정본: AGENTS §10·§11·§14, PROTOCOL §1·§4·§5, WORKFLOW
