@@ -106,7 +106,6 @@ AI는 대장 계정 `bbs1982`로 사용자 승인 댓글을 게시하거나, 승
 - 새 커밋이 추가되면 기존 Approve는 새 코드에 대한 승인으로 재사용할 수 없습니다. 새 SHA로 재검수 및 새 Approve가 필요합니다.
 - `Comment` 리뷰, 일반 Issue 댓글, PR 일반 댓글, 라벨, 반응(reaction)은 병합 승인으로 인정하지 않습니다.
 - Muse와 Claude, ChatGPT는 대장 대신 Approve를 제출할 수 없습니다.
-- 예외: PR 작성자가 `bbs1982`이면 Approve할 수 없으므로, `bbs1982`가 직접 작성한 PR 댓글에 PR 번호와 head SHA 40자리를 적어 승인합니다. 이 경우에만 위 1~6의 Approve 조건과 댓글 불인정 규칙 대신 이 댓글을 인정합니다. 댓글의 SHA는 Claude 검수 통과 SHA, ChatGPT 최종 검토 SHA, 병합 직전 최신 head SHA와 같아야 하며, `created_at`과 `updated_at`이 같아야 합니다.
 
 ### 5.3 병합과 배포
 
