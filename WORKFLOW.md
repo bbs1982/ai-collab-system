@@ -1,5 +1,7 @@
 # 사용 방법 요약
 
+> 구분: 지침 · 이름: 업무지침 · 파일: WORKFLOW.md · 정본: docs/PROTOCOL.md · 정의: AGENTS.md §0
+
 절차의 정본은 [docs/PROTOCOL.md](docs/PROTOCOL.md)입니다. 이 문서는 요약입니다.
 
 1. ChatGPT 지시 → GitHub Issue 등록
