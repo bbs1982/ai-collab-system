@@ -1,6 +1,6 @@
 # 역할과 권한
 
-> 구분: 규정 · 이름: 역할규정 · 파일: docs/ROLES.md · 정의: AGENTS.md §0
+> 구분: 규정 · 이름: 역할규정 · 파일: docs/ROLES.md · 버전: 1.0 · 정의: AGENTS.md §0
 
 ## ChatGPT — 총괄 기획자
 
