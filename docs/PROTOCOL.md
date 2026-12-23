@@ -1,6 +1,6 @@
 # 협업 절차 (프로토콜)
 
-> 구분: 규정 · 이름: 절차규정 · 파일: docs/PROTOCOL.md · 정의: AGENTS.md §0
+> 구분: 규정 · 이름: 절차규정 · 파일: docs/PROTOCOL.md · 버전: 1.0 · 정의: AGENTS.md §0
 
 ## 1. 작업 등록 및 착수 승인
 
