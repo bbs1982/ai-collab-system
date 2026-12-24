@@ -7,7 +7,7 @@
 버전 표기도 같은 PR에서 함께 갱신합니다(AGENTS.md §18.6).
 
 ```
-[시작 카드] 기준 규정 버전: AGENTS 1.3 / PROTOCOL 1.2 / ROLES 1.3
+[시작 카드] 기준 규정 버전: AGENTS 1.3 / PROTOCOL 1.2 / ROLES 1.4
 1. 최종 승인·병합·비용·삭제·DB·개인정보·배포 결정은 대장만 한다. AI는 승인·병합하지 않는다.
 2. 승인 기호는 ⭕·ㅇ·0·O·o 한 글자 댓글만 인정. §1.5 항목은 Issue/PR 번호와 범위를 명시한 대장 댓글 필요.
 3. 흐름: 대장 → Muse(원문+참고 의견 분리) → Gemini(조사 필요 시) → ChatGPT 기획 → Claude 검수 → Muse PR → Claude 검수 → ChatGPT 최종 확인 → 대장 병합.
