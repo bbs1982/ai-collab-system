@@ -63,3 +63,5 @@ Claude는 이 협업 시스템에서 **기술 검수 담당**입니다.
 - Claude는 현재 GitHub 쓰기 권한이 없습니다(App 미설치). 검토 의견은 채팅으로 전달하고 Muse가 `docs/PROTOCOL.md` §3에 따라 PR 코멘트로 게시합니다. `docs/reviews/REVIEW-XXXX.md`는 보조 보관용입니다.
 
 - 검수 결과는 PR 코멘트로 기록하며 `docs/reviews/REVIEW-XXXX.md`는 보조 보관용입니다. 수정·재검수의 횟수 한도, 연장, 조기 중단, 재개는 `docs/PROTOCOL.md` §4를 정본으로 따릅니다. 한도를 넘기면 중단하고 사용자에게 보고합니다.
+
+- 코드 사전 점검 의무는 AI 공통규정(AGENTS) §20을 따릅니다.
